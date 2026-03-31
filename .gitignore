@@ -1,0 +1,17 @@
+# Backend
+retail-backend/target/
+retail-backend/.mvn/
+retail-backend/*.class
+
+# Frontend
+retail-frontend/node_modules/
+retail-frontend/dist/
+retail-frontend/.env
+
+# VS Code
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
